@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    
+
+<header id="header">
+    <nav>
+        <div class="logo">
+            <img src="./logo.webp" alt="">
+        </div>
+        <ul class="menu" data-aos="zoom-out-left">
+            <li><a href="#">Cafe Menu</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Find Us</a></li>
+            <li><a href="#">Alowishus Catering</a></li>
+        </ul>
+        <div class="logo2">
+            <img src="./Screenshot 2025-09-02 193944.png" alt="">
+            <button class="but">Buy Gift Vouchers</button>
+        </div>
+        <div class="logo3">
+            <a id="click1" href="#"><i class="fa-solid fa-bars"></i></a>
+        </div>
+    </nav>
+
+ 
+    <div class="hero">
+        <div class="text">
+
+<h1 data-aos="zoom-out-right">Alowishus</h1>
+<h1 data-aos="zoom-out-right" class="o1">Delicious</h1>
+<h1 data-aos="zoom-out-right" class="o2">Coffee</h1>
+                <img  data-aos="zoom-out-left" src="./cafe.webp" alt="">
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos odio ullam reprehenderit atque, aliquid! Eligendi labore dolorum iure beatae consequatu.</p>
+<div class="button1"  data-aos="zoom-out-right">
+    <button class="but2">Download App</button>
+    <button class="but3">Shop Coffee</button>
+</div>
+        </div>
+        <div class="photo">
+            <div class="photo1" data-aos="zoom-out-left">
+                <img src="./image" alt="">
+            </div>
+            <div class="photo2" data-aos="zoom-out-left">
+                <img src="./cafe.webp" alt="">
+            </div>
+        </div>
+    </div> 
+</header>
+
+
+<div class="page1" id="page1">
+    <a id="icon" href="#"><i class="fa-solid fa-xmark"></i></a>
+    <div class="page01">
+        <select>
+            <option>Product</option>
+            <option>Analytics</option>
+            <option>Security</option>
+            <option>Integration</option>
+            <option>Watch demo</option>
+            <option>Contact sales</option>
+        </select>
+        <ul class="menu2">
+            <li>Features</li>
+            <li>Market Place</li>
+            <li>Company</li>
+        </ul>
+    </div>
+    <h3>Login</h3>
+</div>
+
+
+
+
+<div class="text1" id="text1">
+    <h1>Explore Our Alowishus</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus optio quisquam dicta maxime, perferendis veniam!
+
+</p>
+</div>
+
+
+<div class="page2" id="page2">
+    <div class="card" data-aos="fade-up"
+     data-aos-anchor-placement="center-bottom">
+        <h1>Our Catering</h1>
+        <p>Lorem ipsum dolor sit amet dolors consectetur</p>
+        <div class="picture">
+            <img src="./icon1.webp" alt="">
+        </div>
+        <div class="button2">
+        <button class="but5">Order Catering</button></div>
+    </div>
+    <div class="card" data-aos="fade-up"
+     data-aos-anchor-placement="center-bottom">
+        <h1>The Food</h1>
+        <p>Lorem ipsum dolor sit amet dolors consectetur</p>
+        <div class="picture">
+            <img src="./icon2.webp" alt="">
+        </div>
+        <div class="button2">
+        <button class="but5">Food Menu</button></div>
+    </div>
+    <div class="card" data-aos="fade-up"
+     data-aos-anchor-placement="center-bottom">
+        <h1>The Getato</h1>
+        <p>Lorem ipsum dolor sit amet dolors consectetur</p>
+        <div class="picture">
+            <img src="./icon3.webp" alt="">
+        </div>
+        <div class="button2">
+        <button class="but5">Discover More</button></div>
+    </div>
+</div>
+
+
+
+<div class="page3">
+    <div class="page4" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+        <img src="./cup pic.webp" alt="">
+    </div>
+    <div class="page5">
+        
+        <h1>Order Your</h1>
+        <h1 class="o5">Favourite Coffee</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic reprehenderit repellat aut molestias est, odit quos voluptatem sint dicta, mollitia minima corporis accusantium optio vero?
+            Quos odio ullam reprehenderit atque, aliquid! Eligendi labore dolorum iure beatae consequatu.
+        </p>
+
+        <button class="but5">Order Now</button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+   
+    var click1=document.getElementById("click1")
+  
+
+    click1.addEventListener('click',function(){
+ var icon=document.getElementById("icon")
+    var page1=document.getElementById("page1")  
+    var page2=document.getElementById("page2")  
+    var text1=document.getElementById("text1")  
+    var header=document.getElementById("header")
+
+   
+    header.style.display ="none"
+    text1.style.display ="none"
+    page2.style.display ="none"
+ page1.style.display= "block"
+    })
+    
+    var icon=document.getElementById("icon")
+    icon.addEventListener('click',function(){
+    var page1=document.getElementById("page1")  
+    var page2=document.getElementById("page2")  
+    var text1=document.getElementById("text1")  
+
+    var header=document.getElementById("header")
+
+    text1.style.display ="block"
+   
+    header.style.display ="block"
+    page2.style.display ="block"
+ page1.style.display= "none"
+    })
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js" integrity="sha512-gBYquPLlR76UWqCwD06/xwal4so02RjIR0oyG1TIhSGwmBTRrIkQbaPehPF8iwuY9jFikDHMGEelt0DtY7jtvQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

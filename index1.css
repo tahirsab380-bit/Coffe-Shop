@@ -1,0 +1,533 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  
+}
+header{
+    height:125vh;
+    width:100%;
+    overflow: hidden;
+    background: #f3f4f6;
+}
+nav{
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    gap:45px;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 2px;
+    margin-left: 70px;
+}
+.menu li a{
+    color:rgb(17, 24, 39);
+
+}
+.logo2{
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+button.but{
+    height:47px;
+    width:145px;
+    background: #111827;
+    color:white;
+    font-size: 16px;
+    border:none;
+    border-radius: 6px;
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.menu li a:hover{
+    transition: 0.5s ease-in-out;
+    color: rgb(249, 3, 3);
+    cursor: pointer;
+}
+button.but:hover{
+    background: white;
+    color:black;
+    cursor: pointer;
+    transition: 0.6s ease-in-out;
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 4px rgb(102, 100, 100);
+}
+.hero{
+    display: flex;
+    height:110vh;
+    width:100%;
+}
+.text{
+    height:100%;
+    width:50%;
+
+}
+.photo{
+    height:100%;
+    width:50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.photo2{
+  position: absolute;
+  right:10%;
+ top:210px;
+
+}
+.photo1 img{
+    height:600px;
+    width:600px;
+}
+.photo1{
+    margin-left: -80px;
+}
+.photo2 img{
+    height:95px;
+    width:110px;
+}
+.text h1{
+    margin-top: 77px;
+    color:rgb(10, 10, 10);
+    font-size: 95px;
+    margin-left: 30px;
+}
+.text h1.o1{
+    margin-top: -42px;
+}
+.text h1.o2{
+    margin-top: -42px;
+}
+.text img{
+   left:26.5%;
+   top:64.5%;
+    position: absolute;
+    height:70px;
+    width: 80px;
+}
+
+.text p{
+    
+    padding: 0px 33px;
+}
+.button1{
+  margin-left: 35px;
+  margin-top: 40px;
+  display: flex;
+  gap:20px;
+}
+button.but2{
+     height:53px;
+    width:160px;
+    background: #111827;
+    color:white;
+    font-size: 17px;
+    border:none;
+    border-radius: 6px;
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+button.but3{
+     height:53px;
+    width:160px;
+    background: white;
+    color:black;
+    font-size: 18px;
+    border:none;
+    border-radius: 6px;
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+button.but2:hover{
+    background:white;
+    font-weight: bold;
+    color:red;
+    cursor: pointer;
+    transition: 0.6s ease-in-out;
+    transform: translateY(-3px);
+   
+
+}
+button.but3:hover{
+ background:black;
+    font-weight: bold;
+    color:white;
+    cursor: pointer;
+    transition: 0.6s ease-in-out;
+    transform: translateY(-3px);
+}
+.logo3{
+    display: none;
+}
+
+.page1{
+    height:auto;
+    width:350px;
+    background: white;
+}
+.page1 a{
+    margin-left: 310px;
+    line-height: 50px;
+    color:black;
+    font-size: 21px;
+}
+.page1 .page01{
+    padding: 10px 30px;
+    border:1px solid white;
+    width:250px;
+    height: 180px;
+    border-bottom-color: rgb(146, 142, 142);
+    margin-left: 30px;
+}
+.page1 select{
+    height:45px;
+    width:250px;
+    border:none;
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  outline: none;
+  font-size: 19px;
+}
+.page1 select option{
+    height:45px;
+    width:350px;
+    border:none;
+    background: none;
+  transition: 0.6 ease-in-out;
+
+}
+.page1 .menu2{
+     height:45px;
+    width:250px;
+    border:none;
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  outline: none;
+  font-size: 19px;
+  display: flex;
+  flex-direction: column;
+  gap:10px
+}
+
+.page1 h3{
+    padding: 20px 60px;
+      font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  outline: none;
+  font-size: 19px;
+  color:black;
+  font-weight: 500;
+}
+.page1{
+    display: none;
+    position: absolute;
+    right:0;
+}
+.text1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 120px;
+    align-items: center;
+}
+.text1 h1{
+    color:#0a0a0a;
+    font-size: 48px;
+    font-weight: bold;
+}
+.text1 p{
+    color:rgb(97, 98, 100);
+    padding: 0px 460px;
+    text-align: center;
+    font-size: 18px;
+}
+.page2{
+    height:100vh;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+}
+.card{
+    height:440px;
+    width:315px;
+   
+     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px; 
+    border-radius: 10px;
+}
+.card h1{
+    color:rgb(10, 10, 10);
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.card p{
+     color:rgb(97, 98, 100);
+    padding: 5px 30px;
+
+    font-size: 18px;
+}
+.picture{
+    height:45%;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    
+}
+.button2{
+    text-align: center;
+    margin-top: 25px;
+}
+button.but5{
+    padding:11px 33px;
+      background: #111827;
+    color:white;
+    font-size: 18px;
+    border:none;
+    border-radius: 6px;
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+button.but5:hover{
+      background: linear-gradient(rgb(0, 204, 255));
+    
+    color:white;
+    cursor: pointer;
+    transition: 0.6s ease-in-out;
+    transform: translateY(-3px);
+    box-shadow: 0px 3px 3px   rgb(170, 173, 173);
+}
+.card:hover{
+      
+    
+    color:white;
+    cursor: pointer;
+    transition: 0.6s ease-in-out;
+    transform: translateY(-3px);
+    
+   
+}
+
+.page3{
+    height:90vh;
+    width:100%;
+    overflow: hidden;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.page3 div{
+    height:100%;
+    width:50%;
+    
+}
+.page4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.page4 img{
+    height:500px;
+    width:610px;
+    margin-top: -70px;
+}
+.page5 h1{
+   margin-top: 130px;
+   margin-left: 50px;
+   color:rgb(10, 10, 10);
+   font-size: 48px;
+   
+}
+h1.o5{
+    margin-top: -20px;
+    margin-left: 53px;
+}
+.page5 p{
+       color:rgb(97, 98, 100);
+    padding: 10px 50px;
+  padding-right: 150px;
+    font-size: 18px;
+    word-spacing: 1px;
+}
+.page5 button{
+    margin-left: 45px;
+    margin-top: 20px;
+}
+
+
+@media screen and (max-width:768px) {
+    .menu{
+        display: none;
+    }
+    .logo2{
+        display: none;
+    }
+    .logo3{
+        display: block;
+    }
+    .logo3 a{
+        color:black;
+        font-size: 25px;
+        cursor: pointer;
+    }
+    header{
+        height:180vh;
+    }
+    .hero{
+        height:170vh;
+        display: flex;
+        flex-direction: column;
+    }
+    .text,.photo{
+        width:100%;
+        height: 50%;
+    }
+    .text img{
+        display: none;
+    }
+    .text{
+        height:40%;
+    }
+    .photo{
+        height:60%;
+    }
+    .text h1{
+        font-size: 45px;
+        margin-top: 10px;
+    }
+    .text h1.o1{
+        margin-top: -64px;
+        margin-left: 260px;
+    }
+    .text h1.o2{
+        margin-top: -20px;
+    }
+    .text p{
+        padding: 0;
+        margin: 0;
+        width: 400px;
+        margin-left: 30px;
+        margin-top: 10px;
+        
+    }
+    .button1{
+        display: flex;
+        flex-direction: column;
+    }
+    button.but2,button.but3{
+        width:90%;
+    }
+    .photo{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .photo1{
+        text-align: center;
+        margin-top: -50px;
+        margin-left:30px ;
+    }
+    .photo2{
+        display: none;
+    }
+   .photo1 img{
+    height:470px;
+    width:470px;
+
+   }
+   .text1 h1{
+    font-size: 30px;
+    text-align: center;
+   }
+   .text1 p{
+    padding: 10px 30px;
+   }
+   .page2{
+    height: 270vh;
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+    gap:100px;
+   }
+   .card{
+    width:80%;
+   }
+  .page3{
+    height: 170vh;
+    width:100%;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+  }
+  .page3 .page4{
+    width: 100%;
+    height: 100vh;
+  }
+  .page4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    height:40%;
+    border: none;
+    outline: none;
+  }
+    .page5{
+  /* border:1px solid; */
+ width: 100%;
+    
+    height:70vh;
+  }
+  .page4 img{
+    height:400px;
+    width:460px;
+  }
+
+  .page5 p{
+    padding: 0;
+    margin: 0;
+    color: black;
+  }
+  .page5 h1{
+    margin: 0;
+    font-size: 30px;
+    color: black;
+    
+  }
+
+
+
+
+
+
+  
+}
